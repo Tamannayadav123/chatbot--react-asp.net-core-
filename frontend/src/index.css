@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg:#0f172a;
+  --panel:#111827;
+  --muted:#94a3b8;
+  --accent:"#7c3aed";
+}
+
+body{
+  @apply bg-[var(--bg)] text-white;
+  font-family:Inter,sustem-ui,sans-serif;
+}
+
+/* -webkit-scrollbar is a pseudo css element which is used to style scrollbar in the document  */
+.scrollbar-hidden::-webkit-scrollbar{  
+  display:none;
+}
